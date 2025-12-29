@@ -1,2 +1,2 @@
 # humanoid-bench-models
-AI models for humanoid benchmark secured by AI model validator technology. 
+AI models for humanoid benchmark verified by AI model validator technology. 
